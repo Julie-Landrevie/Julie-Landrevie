@@ -1,7 +1,7 @@
 # Julie Landrevie
-### Football Data & Video Analyst
+### Data & sport science engineer · Football performance
 
-*Turning football data into tactical and performance decisions.*
+*Data, vidéo et sport science en football, football féminin d'abord.*
 
 [![Site](https://img.shields.io/badge/Portfolio-julie--landrevie.github.io-0d8f84?style=flat-square)](https://julie-landrevie.github.io/)
 [![Notion](https://img.shields.io/badge/Détails-Notion-black?style=flat-square&logo=notion)](https://notion.so/julie-landrevie)
@@ -33,6 +33,7 @@ Pipeline R complet de monitoring de la charge interne et externe sur deux saison
 - **Ratio et valeurs absolues** : pour un même ACWR de 0,8, la charge aiguë varie de 189 à 379 UA/jour ; dans 94 % des pics de course à haute intensité, l'ACWR sRPE reste sous le seuil
 - **Retour au jeu** : reprise progressive après une absence individuelle (59 % → 76 % → 100 % en 3 semaines), 148 % de la charge d'avant dès la 1re semaine après une coupure collective, profil accélération-vitesse en séance (Morin et al.)
 - **Seuils féminins** (SkillCorner) : 67 % des journées avec du sprint au-dessus de 23 km/h, contre 44 % avec le seuil masculin de 25 km/h
+- **Titulaires et non-titulaires** (exploratoire) : comparée à elle-même, une joueuse qui ne débute pas fait la moitié du sprint sur le cycle de match (rapport 0,50, IC 95 % 0,34 à 0,78), et les entraînements suivants ne compensent pas (distance ×1,02)
 
 **Stack :** R · tidyverse · ggplot2 · arrow · R Markdown · JavaScript · Plotly · GitHub Pages
 
@@ -92,15 +93,34 @@ Les seuils de vitesse publiés par **SkillCorner** (sprint > 23 km/h, accéléra
 
 ---
 
-## 🔬 Trois études courtes sur le football féminin
+## 🧱 Analytics Cup 2.0 (SkillCorner × PySport) — highline
 
-Trois questions, un même dépôt, des intervalles de confiance à chaque fois (StatsBomb Open Data).
+> **Une équipe doit-elle remonter sa ligne défensive quand le porteur du ballon est libre ?**
+
+Sur les 20 matchs de tracking ouverts de SkillCorner (A-League 2024/25), je mesure ce qu'une ligne plus haute rapporte (tirs créés dans les 15 s) et ce qu'elle coûte (tirs concédés), situation par situation, avec son incertitude, puis j'en fais un outil de décision ouvert pour un staff.
+
+- **Données vérifiées d'abord** : la caméra suit le ballon, les 10 joueurs de champ ne sont tous détectés que dans 14 % des moments ; l'erreur de position est simulée pour chaque ligne (incertitude médiane 0,9 m)
+- **Résultat solide** : l'écart entre porteur libre et porteur pressé, **−2,34 points** (IC 95 % −3,34 à −1,42), dans les deux moitiés des données et dans les 9 variantes de mes choix. Une ligne plus haute paie quand le porteur est pressé (+1,43), coûte plutôt quand il est libre (−0,90, une tendance)
+- **Ce qui n'est pas établi, écrit dans le README** : association et non causalité, 20 matchs, résultat porté par des positions extrapolées, Body Pose exploratoire
+- Protocole publié avant les résultats, journal des décisions, CI sur 3 systèmes, API pour ses propres données de tracking
+
+**Stack :** Python · pandas · bootstrap par match · SkillCorner open data (tracking, Game Intelligence, Body Pose) · pytest · GitHub Actions
+
+[![Code](https://img.shields.io/badge/Code_et_README-GitHub-181717?style=flat-square&logo=github)](https://github.com/Julie-Landrevie/highline)
+
+---
+
+## 🔬 Cinq études courtes sur le football féminin
+
+Cinq questions, un même dépôt, des intervalles de confiance à chaque fois (StatsBomb Open Data).
 
 | Étude | Question | Résultat clé |
 |-------|----------|--------------|
 | **Phases arrêtées** | Le football féminin dépend-il davantage des coups de pied arrêtés ? | Non : 39,8 % du xG hors penalty des deux côtés (écart 0,0 point, IC 95 % −1,3 à +1,3). La définition retenue pèse plus que le genre (17 % → 50 %) |
-| **Penalties** | Où tirent les joueuses, avec quelle réussite ? | 45 % visent le bas à droite de la gardienne ; 60,9 % de réussite en séance de tirs au but contre 76,2 % en match |
+| **Penalties** | Où tirent les joueuses, avec quelle réussite ? | 45 % visent le bas à droite de la gardienne ; 60,9 % de réussite en séance de tirs au but contre 76,2 % en match. Pour prédire la direction, la barre à battre est 55 %, pas 33 % |
 | **Fiabilité des statistiques** | Combien de minutes avant qu'une statistique par 90 soit fiable ? | 22 statistiques sur 24 fiables sur une saison de WSL ; les contres demandent 2 026 minutes. Aussi fiables que chez les hommes à minutes égales |
+| **Test du quart supérieur** | Les styles intenses sont-ils plus fréquents chez les joueuses ? (méthode SCOUTED × SkillCorner) | 39 % des joueuses de WSL dépassent le top 25 % de la Premier League en pressions, 4 % en duels aériens ; témoin masculin entre 20 et 28 % |
+| **Liga F par phase** | Passer plus par minute de possession, est-ce gagner plus ? | Entre équipes, oui (+0,56 ; +0,77 dans le dernier tiers). D'un match à l'autre, non (−0,14) |
 
 **Stack :** Python · pandas · bootstrap · intervalles de Wilson · Spearman-Brown · pytest
 
@@ -115,7 +135,8 @@ Trois questions, un même dépôt, des intervalles de confiance à chaque fois (
 | ⚖️ **Suivi de charge — football féminin** | Charge interne et externe, GPS, alertes, retour au jeu, seuils féminins — SoccerMon | R · arrow · Plotly | [Tableau de bord ↗](https://julie-landrevie.github.io/womens-football-load-monitoring/) |
 | 📏 **Vestiaire** | Seuils de sprint féminins (SkillCorner) sur les GPS SoccerMon : 43 % → 15 % de matchs sans sprint | Python · pandas | [Code ↗](https://github.com/Julie-Landrevie/vestiaire-metrics) |
 | ⚖️ **Opportunités égales** | Classer les joueuses par minute, par possession, par fenêtre de match — 4 championnats féminins | Python · Streamlit · Altair | [Live ↗](https://womens-football-opportunity.streamlit.app) |
-| 🔬 **Trois études courtes** | Phases arrêtées, penalties, fiabilité des statistiques en football féminin | Python · bootstrap · pytest | [Code ↗](https://github.com/Julie-Landrevie/etudes-football-feminin) |
+| 🔬 **Cinq études courtes** | Phases arrêtées, penalties, fiabilité des statistiques, test du quart supérieur, Liga F par phase | Python · bootstrap · pytest | [Code ↗](https://github.com/Julie-Landrevie/etudes-football-feminin) |
+| 🧱 **highline (Analytics Cup 2.0)** | Remonter la ligne défensive selon la situation du porteur : gain et coût en tirs, avec incertitude — tracking SkillCorner | Python · bootstrap · Body Pose | [Code ↗](https://github.com/Julie-Landrevie/highline) |
 | 🤖 **Assistant IA — Lois du Jeu** | RAG sur le livret IFAB 2026/27 et grille d'évaluation : 22 % → 0 % de réponses fausses avec le texte officiel | Python · BM25 · API Mistral | [Code ↗](https://github.com/Julie-Landrevie/lois-du-jeu-ia) |
 | 🔍 **ScoutPro** | Scouting interactif — 6 343 joueurs (compétitions masculines), percentiles par groupe de postes, Scout Report | Python · StatsBomb · Streamlit | [Live ↗](https://scoutpro-football.streamlit.app) |
 | 🏃 **Physical Intensity & Tracking** | Kilométrage, vitesse max, zones d'intensité — SkillCorner + Metrica Sports | Python · pandas · Plotly | [Live ↗](https://physical-tracking.streamlit.app) |
@@ -150,7 +171,7 @@ Programmation    │ Python · pandas · mplsoccer · Plotly · Streamlit
                  │ R · tidyverse · ggplot2 · R Markdown
 IA générative    │ RAG (recherche BM25) · API Mistral · évaluation (juge automatique + relecture)
 Statistiques     │ bootstrap · intervalles de Wilson · Spearman-Brown · Poisson · Monte Carlo
-Sources data     │ StatsBomb · SkillCorner · Metrica Sports · SoccerMon (GPS) · FBref
+Sources data     │ StatsBomb · SkillCorner (tracking, Game Intelligence, Body Pose) · Metrica Sports · SoccerMon (GPS) · FBref
 Environnement    │ Jupyter · Git · VS Code · GitHub Pages
 ```
 
