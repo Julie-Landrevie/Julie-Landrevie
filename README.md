@@ -111,9 +111,9 @@ Sur les 20 matchs de tracking ouverts de SkillCorner (A-League 2024/25), je mesu
 
 ---
 
-## 🔬 Six études courtes sur le football féminin
+## 🔬 Sept études courtes sur le football féminin
 
-Six questions, un même dépôt, des intervalles de confiance à chaque fois (StatsBomb Open Data).
+Sept questions, un même dépôt, des intervalles de confiance à chaque fois (StatsBomb Open Data ; Wikipédia pour les affluences).
 
 | Étude | Question | Résultat clé |
 |-------|----------|--------------|
@@ -123,6 +123,7 @@ Six questions, un même dépôt, des intervalles de confiance à chaque fois (St
 | **Test du quart supérieur** | Les styles intenses sont-ils plus fréquents chez les joueuses ? (méthode SCOUTED × SkillCorner) | 39 % des joueuses de WSL dépassent le top 25 % de la Premier League en pressions, 4 % en duels aériens ; témoin masculin entre 20 et 28 % |
 | **Liga F par phase** | Passer plus par minute de possession, est-ce gagner plus ? | D'un match à l'autre, non (−0,14). Entre équipes, une piste à confirmer : +0,56 sur 16 équipes (IC 95 % −0,05 à +0,85) |
 | **Cinq championnats** | Le style est-il celui de la ligue ou de l'équipe ? | Celui de l'équipe : le championnat explique 0 à 15 % des écarts (62 équipes). Passer plus que d'habitude ne rapporte pas plus de points (−0,10, IC 95 % −0,14 à −0,05) |
+| **Grand stade** | En WSL, que change un match dans le stade de l'équipe masculine ? | Près de cinq fois plus de public (×4,7, IC 95 % ×3,9 à ×5,7). Pas de changement visible sur le terrain une fois les adversaires pris en compte, mais l'incertitude reste large |
 
 **Stack :** Python · pandas · bootstrap · intervalles de Wilson · Spearman-Brown · pytest
 
@@ -137,7 +138,7 @@ Six questions, un même dépôt, des intervalles de confiance à chaque fois (St
 | ⚖️ **Suivi de charge — football féminin** | Charge interne et externe, GPS, alertes, retour au jeu, seuils féminins — SoccerMon | R · arrow · Plotly | [Tableau de bord ↗](https://julie-landrevie.github.io/womens-football-load-monitoring/) |
 | 📏 **Vestiaire** | Seuils de sprint féminins (SkillCorner) sur les GPS SoccerMon : 43 % → 15 % de matchs sans sprint | Python · pandas | [Code ↗](https://github.com/Julie-Landrevie/vestiaire-metrics) |
 | ⚖️ **Opportunités égales** | Classer les joueuses par minute, par possession, par fenêtre de match — 4 championnats féminins | Python · Streamlit · Altair | [Live ↗](https://womens-football-opportunity.streamlit.app) |
-| 🔬 **Six études courtes** | Phases arrêtées, penalties, fiabilité des statistiques, test du quart supérieur, Liga F par phase, style de cinq championnats | Python · bootstrap · pytest | [Code ↗](https://github.com/Julie-Landrevie/etudes-football-feminin) |
+| 🔬 **Sept études courtes** | Phases arrêtées, penalties, fiabilité des statistiques, test du quart supérieur, Liga F par phase, style de cinq championnats, grand stade | Python · bootstrap · pytest | [Code ↗](https://github.com/Julie-Landrevie/etudes-football-feminin) |
 | 🧱 **highline (Analytics Cup 2.0)** | Remonter la ligne défensive selon la situation du porteur : gain et coût en tirs, avec incertitude — tracking SkillCorner | Python · bootstrap · Body Pose | [Code ↗](https://github.com/Julie-Landrevie/highline) |
 | 🤖 **Assistant IA — Lois du Jeu** | RAG sur le livret IFAB 2026/27 et grille d'évaluation : 22 % → 0 % de réponses fausses avec le texte officiel | Python · BM25 · API Mistral | [Code ↗](https://github.com/Julie-Landrevie/lois-du-jeu-ia) |
 | 🔍 **ScoutPro** | Scouting interactif — 621 joueuses (4 championnats féminins 2023/24) et 6 560 joueurs, référentiels séparés, percentiles par poste, fiche données + vidéo | Python · StatsBomb · Streamlit | [Live ↗](https://scoutpro-football.streamlit.app) |
