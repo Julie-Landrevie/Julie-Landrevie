@@ -84,6 +84,7 @@ Les seuils de vitesse publiés par **SkillCorner** (sprint > 23 km/h, accéléra
 
 - **×1,33** de pressions par minute pour une remplaçante, comparée à elle-même titulaire sur la même fenêtre de match (200 joueuses)
 - **34 %** des joueuses changent nettement de rang en pressions quand on passe du « par 90 » au « par possession adverse »
+- **Aucune façon de compter les pressions n'est neutre** : le par 90 défavorise les joueuses des équipes dominantes (−0,33), le par possession les favorise (+0,30), même corrigé par zone (+0,37)
 - Application pour comparer deux joueuses selon la normalisation choisie
 
 **Stack :** Python · pandas · bootstrap · Streamlit · Altair · pytest
@@ -110,9 +111,9 @@ Sur les 20 matchs de tracking ouverts de SkillCorner (A-League 2024/25), je mesu
 
 ---
 
-## 🔬 Cinq études courtes sur le football féminin
+## 🔬 Six études courtes sur le football féminin
 
-Cinq questions, un même dépôt, des intervalles de confiance à chaque fois (StatsBomb Open Data).
+Six questions, un même dépôt, des intervalles de confiance à chaque fois (StatsBomb Open Data).
 
 | Étude | Question | Résultat clé |
 |-------|----------|--------------|
@@ -120,7 +121,8 @@ Cinq questions, un même dépôt, des intervalles de confiance à chaque fois (S
 | **Penalties** | Où tirent les joueuses, avec quelle réussite ? | 45 % visent le bas à droite de la gardienne ; 60,9 % de réussite en séance de tirs au but contre 76,2 % en match. Pour prédire la direction, la barre à battre est 55 %, pas 33 % |
 | **Fiabilité des statistiques** | Combien de minutes avant qu'une statistique par 90 soit fiable ? | 22 statistiques sur 24 fiables sur une saison de WSL ; les contres demandent 2 026 minutes. Aussi fiables que chez les hommes à minutes égales |
 | **Test du quart supérieur** | Les styles intenses sont-ils plus fréquents chez les joueuses ? (méthode SCOUTED × SkillCorner) | 39 % des joueuses de WSL dépassent le top 25 % de la Premier League en pressions, 4 % en duels aériens ; témoin masculin entre 20 et 28 % |
-| **Liga F par phase** | Passer plus par minute de possession, est-ce gagner plus ? | Entre équipes, oui (+0,56 ; +0,77 dans le dernier tiers). D'un match à l'autre, non (−0,14) |
+| **Liga F par phase** | Passer plus par minute de possession, est-ce gagner plus ? | D'un match à l'autre, non (−0,14). Entre équipes, une piste à confirmer : +0,56 sur 16 équipes (IC 95 % −0,05 à +0,85) |
+| **Cinq championnats** | Le style est-il celui de la ligue ou de l'équipe ? | Celui de l'équipe : le championnat explique 0 à 15 % des écarts (62 équipes). Passer plus que d'habitude ne rapporte pas plus de points (−0,10, IC 95 % −0,14 à −0,05) |
 
 **Stack :** Python · pandas · bootstrap · intervalles de Wilson · Spearman-Brown · pytest
 
@@ -135,7 +137,7 @@ Cinq questions, un même dépôt, des intervalles de confiance à chaque fois (S
 | ⚖️ **Suivi de charge — football féminin** | Charge interne et externe, GPS, alertes, retour au jeu, seuils féminins — SoccerMon | R · arrow · Plotly | [Tableau de bord ↗](https://julie-landrevie.github.io/womens-football-load-monitoring/) |
 | 📏 **Vestiaire** | Seuils de sprint féminins (SkillCorner) sur les GPS SoccerMon : 43 % → 15 % de matchs sans sprint | Python · pandas | [Code ↗](https://github.com/Julie-Landrevie/vestiaire-metrics) |
 | ⚖️ **Opportunités égales** | Classer les joueuses par minute, par possession, par fenêtre de match — 4 championnats féminins | Python · Streamlit · Altair | [Live ↗](https://womens-football-opportunity.streamlit.app) |
-| 🔬 **Cinq études courtes** | Phases arrêtées, penalties, fiabilité des statistiques, test du quart supérieur, Liga F par phase | Python · bootstrap · pytest | [Code ↗](https://github.com/Julie-Landrevie/etudes-football-feminin) |
+| 🔬 **Six études courtes** | Phases arrêtées, penalties, fiabilité des statistiques, test du quart supérieur, Liga F par phase, style de cinq championnats | Python · bootstrap · pytest | [Code ↗](https://github.com/Julie-Landrevie/etudes-football-feminin) |
 | 🧱 **highline (Analytics Cup 2.0)** | Remonter la ligne défensive selon la situation du porteur : gain et coût en tirs, avec incertitude — tracking SkillCorner | Python · bootstrap · Body Pose | [Code ↗](https://github.com/Julie-Landrevie/highline) |
 | 🤖 **Assistant IA — Lois du Jeu** | RAG sur le livret IFAB 2026/27 et grille d'évaluation : 22 % → 0 % de réponses fausses avec le texte officiel | Python · BM25 · API Mistral | [Code ↗](https://github.com/Julie-Landrevie/lois-du-jeu-ia) |
 | 🔍 **ScoutPro** | Scouting interactif — 621 joueuses (4 championnats féminins 2023/24) et 6 560 joueurs, référentiels séparés, percentiles par poste, fiche données + vidéo | Python · StatsBomb · Streamlit | [Live ↗](https://scoutpro-football.streamlit.app) |
