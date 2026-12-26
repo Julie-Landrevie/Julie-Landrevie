@@ -123,7 +123,7 @@ Huit questions, un même dépôt, des intervalles de confiance à chaque fois (S
 | **Test du quart supérieur** | Les styles intenses sont-ils plus fréquents chez les joueuses ? (méthode SCOUTED × SkillCorner) | 39 % des joueuses de WSL dépassent le top 25 % de la Premier League en pressions, 4 % en duels aériens ; témoin masculin entre 20 et 28 % |
 | **Liga F par phase** | Passer plus par minute de possession, est-ce gagner plus ? | D'un match à l'autre, non (−0,14). Entre équipes, une piste à confirmer : +0,56 sur 16 équipes (IC 95 % −0,05 à +0,85) |
 | **Cinq championnats** | Le style est-il celui de la ligue ou de l'équipe ? | Celui de l'équipe : le championnat explique 0 à 15 % des écarts (62 équipes). Passer plus que d'habitude ne rapporte pas plus de points (−0,10, IC 95 % −0,14 à −0,05) |
-| **Grand stade** | En WSL, que change un match dans le stade de l'équipe masculine ? | Près de cinq fois plus de public (×4,7, IC 95 % ×3,9 à ×5,7). Pas de changement visible sur le terrain une fois les adversaires pris en compte, mais l'incertitude reste large |
+| **Grand stade** | En WSL, que change un match dans le stade de l'équipe masculine ? | Près de cinq fois plus de public (×4,7, IC 95 % ×3,9 à ×5,7). Pas de changement visible sur le terrain une fois les adversaires pris en compte, mais l'incertitude reste large. Et pas de hausse visible ensuite au stade habituel (×0,90, IC 95 % ×0,77 à ×1,04) |
 | **Corners** | Que peut-on croire au bout d'une saison ? | Comment une équipe joue ses corners (part jouée court : fiabilité 0,74), pas ce qu'ils rapportent (0,54 au mieux). Et jouer court rapporte moins : −1,1 xG pour 100 corners (IC 95 % −1,7 à −0,5) |
 
 **Stack :** Python · pandas · bootstrap · intervalles de Wilson · Spearman-Brown · pytest
