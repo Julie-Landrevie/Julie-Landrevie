@@ -111,9 +111,9 @@ Sur les 20 matchs de tracking ouverts de SkillCorner (A-League 2024/25), je mesu
 
 ---
 
-## 🔬 Neuf études courtes sur le football féminin
+## 🔬 Dix études courtes sur le football féminin
 
-Neuf questions, un même dépôt, des intervalles de confiance à chaque fois (StatsBomb Open Data ; Wikipédia pour les affluences).
+Dix questions, un même dépôt, des intervalles de confiance à chaque fois (StatsBomb Open Data ; Wikipédia pour les affluences).
 
 | Étude | Question | Résultat clé |
 |-------|----------|--------------|
@@ -126,6 +126,7 @@ Neuf questions, un même dépôt, des intervalles de confiance à chaque fois (S
 | **Grand stade** | En WSL, que change un match dans le stade de l'équipe masculine ? | Près de cinq fois plus de public (×4,7, IC 95 % ×3,9 à ×5,7). Pas de changement visible sur le terrain une fois les adversaires pris en compte, mais l'incertitude reste large. Et pas de hausse visible ensuite au stade habituel (×0,90, IC 95 % ×0,77 à ×1,04) |
 | **Corners** | Que peut-on croire au bout d'une saison ? | Comment une équipe joue ses corners cette saison-là (part jouée court : fiabilité 0,74), pas ce qu'ils rapportent (0,54 au mieux). Les buts sur corner ne se répètent pas la saison suivante (lien de 0,06, NWSL 2017-2026). Et jouer court rapporte moins : −1,1 xG pour 100 corners (IC 95 % −1,7 à −0,5) |
 | **Actions défensives** | Les compter ou leur donner une valeur ? Et est-ce juste ? | Compter est fiable plus vite, dans les huit saisons testées (840 minutes environ, contre 4 580 pour la valeur nette). Mais faire plus d'actions n'est pas défendre mieux : les défenseures sélectionnées en équipe nationale en font moins (−0,45 écart-type, IC 95 % −0,69 à −0,20). Mieux vaut les rapporter à ce que demandent ses zones, sans oublier le niveau du club |
+| **Changer de club** | Quelles statistiques suivent une joueuse qui part ? | Ses passes réussies prennent surtout le niveau de sa nouvelle équipe (0,82 sur 1, IC 95 % 0,67 à 0,98), ses conduites aussi (0,72). Pour les dribbles, les tacles et les duels, le niveau de l'équipe compte peu. Mon pronostic (les passes suivent mieux la joueuse que les actions défensives) n'est pas confirmé |
 
 **Stack :** Python · pandas · bootstrap · intervalles de Wilson · Spearman-Brown · pytest
 
@@ -141,7 +142,7 @@ Neuf questions, un même dépôt, des intervalles de confiance à chaque fois (S
 | 📏 **Vestiaire** | Seuils de sprint féminins (SkillCorner) sur les GPS SoccerMon : 43 % → 15 % de matchs sans sprint | Python · pandas | [Code ↗](https://github.com/Julie-Landrevie/vestiaire-metrics) |
 | 🎲 **Simulateur de fin de saison** | Titre, Europe, maintien : 20 000 fins de saison pour quatre championnats féminins (France, Angleterre, Espagne, Allemagne), mises à jour deux fois par semaine | Python · Poisson · Streamlit · GitHub Actions | [Live ↗](https://womens-league-simulator.streamlit.app) |
 | ⚖️ **Opportunités égales** | Classer les joueuses par minute, par possession, par fenêtre de match — 4 championnats féminins | Python · Streamlit · Altair | [Live ↗](https://womens-football-opportunity.streamlit.app) |
-| 🔬 **Neuf études courtes** | Phases arrêtées, penalties, fiabilité des statistiques, test du quart supérieur, Liga F par phase, style de cinq championnats, grand stade, corners, actions défensives | Python · bootstrap · pytest | [Code ↗](https://github.com/Julie-Landrevie/womens-football-studies) |
+| 🔬 **Dix études courtes** | Phases arrêtées, penalties, fiabilité des statistiques, test du quart supérieur, Liga F par phase, style de cinq championnats, grand stade, corners, actions défensives, changement de club | Python · bootstrap · pytest | [Code ↗](https://github.com/Julie-Landrevie/womens-football-studies) |
 | 🧱 **highline (Analytics Cup 2.0)** | Remonter la ligne défensive selon la situation du porteur : gain et coût en tirs, avec incertitude — tracking SkillCorner | Python · bootstrap · Body Pose | [Code ↗](https://github.com/Julie-Landrevie/highline) |
 | 🤖 **Assistant IA — Lois du Jeu** | RAG sur le livret IFAB 2026/27 et grille d'évaluation : 22 % → 0 % de réponses fausses avec le texte officiel | Python · BM25 · API Mistral | [Code ↗](https://github.com/Julie-Landrevie/lois-du-jeu-ia) |
 | 🔍 **ScoutPro** | Scouting interactif — 621 joueuses (4 championnats féminins 2023/24) et 6 560 joueurs, référentiels séparés, percentiles par poste, fiche données + vidéo | Python · StatsBomb · Streamlit | [Live ↗](https://scoutpro-football.streamlit.app) |
