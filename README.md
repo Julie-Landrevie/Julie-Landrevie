@@ -4,7 +4,7 @@
 *Data, video and sport science in football, women's football first.*
 
 [![Site](https://img.shields.io/badge/Portfolio-julie--landrevie.github.io-0d8f84?style=flat-square)](https://julie-landrevie.github.io/)
-[![Notion](https://img.shields.io/badge/Details-Notion_(in_French)-black?style=flat-square&logo=notion)](https://notion.so/julie-landrevie)
+[![Notion](https://img.shields.io/badge/Details-Notion-black?style=flat-square&logo=notion)](https://notion.so/julie-landrevie)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Julie_Landrevie-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/julie-landrevie)
 [![Email](https://img.shields.io/badge/Email-julie.landrevie%40free.fr-EA4335?style=flat-square&logo=gmail)](mailto:julie.landrevie@free.fr)
 
@@ -29,7 +29,7 @@ Certified in **Sports Analytics** (University of Michigan) and **Video & Data An
 A complete R pipeline that monitors internal and external load over two seasons of two Norwegian top-division women's teams (**SoccerMon** open data: 50 players, daily questionnaires and 10,075 GPS files at 10 Hz, ~99 GB).
 
 - **Quality control first**: a day with no report is recorded as 0 (rest and missing entry look the same) → no alert below 70% of documented days
-- **Alerts a staff can use**: from about 1 day in 5 on alert to 13–16 episodes per player per year
+- **Alerts a staff can use**: from about 1 day in 5 on alert to 7–11 episodes per player per year
 - **Ratio and absolute values**: for the same ACWR of 0.8, acute load ranges from 189 to 379 AU/day; in 94% of high-intensity running spikes, the sRPE ACWR stays below the threshold
 - **Return to play**: gradual return after an individual absence (59% → 76% → 100% in 3 weeks), 148% of the previous load from week 1 after a team break, acceleration-speed profile measured in training (Morin et al.)
 - **Women-specific thresholds** (SkillCorner): 67% of days include sprinting above 23 km/h, against 44% with the men's threshold of 25 km/h
