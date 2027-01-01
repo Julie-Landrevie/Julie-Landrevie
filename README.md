@@ -1,185 +1,185 @@
 # Julie Landrevie
 ### Data & sport science engineer · Football performance
 
-*Data, vidéo et sport science en football, football féminin d'abord.*
+*Data, video and sport science in football, women's football first.*
 
 [![Site](https://img.shields.io/badge/Portfolio-julie--landrevie.github.io-0d8f84?style=flat-square)](https://julie-landrevie.github.io/)
-[![Notion](https://img.shields.io/badge/Détails-Notion-black?style=flat-square&logo=notion)](https://notion.so/julie-landrevie)
+[![Notion](https://img.shields.io/badge/Details-Notion_(in_French)-black?style=flat-square&logo=notion)](https://notion.so/julie-landrevie)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Julie_Landrevie-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/julie-landrevie)
 [![Email](https://img.shields.io/badge/Email-julie.landrevie%40free.fr-EA4335?style=flat-square&logo=gmail)](mailto:julie.landrevie@free.fr)
 
 ---
 
-## Qui je suis
+## About me
 
-Après plus de 4 ans en cabinet de conseil, dont une mission pour les **Jeux Olympiques Paris 2024**, je me reconvertis vers l'analyse data, vidéo et performance dans le football.
+After more than 4 years in consulting, including an assignment for the **Paris 2024 Olympic Games**, I am moving into data, video and performance analysis in football.
 
-Ce n'est pas un virage à 180°. C'est la même logique : **comprendre des systèmes complexes, extraire ce qui compte, et le rendre actionnable**. Sauf qu'aujourd'hui, le terrain de jeu c'est un rectangle vert et les 22 joueurs et joueuses qui s'y déplacent.
+It is not a complete change of direction. The logic is the same: **understand complex systems, find what matters, and make it usable**. Except that today, the playing field is a green rectangle and the 22 players moving on it.
 
-Certifiée en **Sports Analytics** (Université du Michigan) et **Analyse Vidéo & Data dans le Sport** (Université de Lorraine), je travaille à la fois le code (Python, R, StatsBomb, SkillCorner, GPS) et la vidéo (Dartfish et Once Sport certifiée ; Nacsport en cours).
+Certified in **Sports Analytics** (University of Michigan) and **Video & Data Analysis in Sport** (Université de Lorraine), I work with both code (Python, R, StatsBomb, SkillCorner, GPS) and video (certified in Dartfish and Once Sport; Nacsport in progress).
 
-> Ce qui me distingue : je fais les deux. Data **et** vidéo. Chiffres **et** images. C'est rare — et c'est délibéré.
+> What sets me apart: I do both. Data **and** video. Numbers **and** images. It is rare, and it is deliberate.
 
 ---
 
-## ⭐ Projet phare — Suivi de charge en football féminin d'élite
+## ⭐ Flagship project — Load monitoring in elite women's football
 
-> **Le travail quotidien d'un sport scientist, de la donnée brute au tableau de bord du staff.**
+> **A sport scientist's daily work, from raw data to the staff dashboard.**
 
-Pipeline R complet de monitoring de la charge interne et externe sur deux saisons de deux équipes féminines de première division norvégienne (données ouvertes **SoccerMon** : 50 joueuses, questionnaires quotidiens et 10 075 fichiers GPS à 10 Hz, ~99 Go).
+A complete R pipeline that monitors internal and external load over two seasons of two Norwegian top-division women's teams (**SoccerMon** open data: 50 players, daily questionnaires and 10,075 GPS files at 10 Hz, ~99 GB).
 
-- **Contrôle qualité d'abord** : un jour sans déclaration y vaut 0 (repos et oubli indiscernables) → aucune alerte sous 70 % de jours documentés
-- **Alertes utilisables par un staff** : de ~1 jour sur 5 en alerte à 13–16 épisodes par joueuse et par an
-- **Ratio et valeurs absolues** : pour un même ACWR de 0,8, la charge aiguë varie de 189 à 379 UA/jour ; dans 94 % des pics de course à haute intensité, l'ACWR sRPE reste sous le seuil
-- **Retour au jeu** : reprise progressive après une absence individuelle (59 % → 76 % → 100 % en 3 semaines), 148 % de la charge d'avant dès la 1re semaine après une coupure collective, profil accélération-vitesse en séance (Morin et al.)
-- **Seuils féminins** (SkillCorner) : 67 % des journées avec du sprint au-dessus de 23 km/h, contre 44 % avec le seuil masculin de 25 km/h
-- **Titulaires et non-titulaires** (exploratoire) : comparée à elle-même, une joueuse qui ne débute pas fait la moitié du sprint sur le cycle de match (rapport 0,50, IC 95 % 0,34 à 0,78), et les entraînements suivants ne compensent pas (distance ×1,02)
+- **Quality control first**: a day with no report is recorded as 0 (rest and missing entry look the same) → no alert below 70% of documented days
+- **Alerts a staff can use**: from about 1 day in 5 on alert to 13–16 episodes per player per year
+- **Ratio and absolute values**: for the same ACWR of 0.8, acute load ranges from 189 to 379 AU/day; in 94% of high-intensity running spikes, the sRPE ACWR stays below the threshold
+- **Return to play**: gradual return after an individual absence (59% → 76% → 100% in 3 weeks), 148% of the previous load from week 1 after a team break, acceleration-speed profile measured in training (Morin et al.)
+- **Women-specific thresholds** (SkillCorner): 67% of days include sprinting above 23 km/h, against 44% with the men's threshold of 25 km/h
+- **Starters and non-starters** (exploratory): compared with herself, a player who does not start covers half the sprint distance over the match cycle (ratio 0.50, 95% CI 0.34 to 0.78), and the following training sessions do not make up for it (distance ×1.02)
 
-**Stack :** R · tidyverse · ggplot2 · arrow · R Markdown · JavaScript · Plotly · GitHub Pages
+**Stack:** R · tidyverse · ggplot2 · arrow · R Markdown · JavaScript · Plotly · GitHub Pages
 
-[![Tableau de bord](https://img.shields.io/badge/▶_Tableau_de_bord-GitHub_Pages-0d8f84?style=flat-square&logo=github)](https://julie-landrevie.github.io/womens-football-load-monitoring/)
+[![Dashboard](https://img.shields.io/badge/▶_Dashboard-GitHub_Pages-0d8f84?style=flat-square&logo=github)](https://julie-landrevie.github.io/womens-football-load-monitoring/)
 [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/Julie-Landrevie/womens-football-load-monitoring)
 
 ---
 
-## 🤖 Projet IA — Assistant sur les Lois du Jeu, avec évaluation
+## 🤖 AI project — Laws of the Game assistant, with its evaluation
 
-> **Un modèle de langage répond-il mieux avec le texte officiel ? Et comment le mesurer ?**
+> **Does a language model answer better with the official text? And how do we measure it?**
 
-Assistant de questions-réponses sur le livret **IFAB 2026/27** (276 pages) : découpage du PDF par loi avec contrôle qualité, recherche documentaire (RAG, BM25 codé à la main), génération via l'API Mistral avec citation obligatoire de la loi. Surtout, une **grille d'évaluation sur 40 questions** : exactitude, bonne loi citée, refus justifiés, rappel de la recherche, relecture humaine des cas contestés.
+A question-answering assistant on the **IFAB 2026/27** booklet (276 pages): PDF split law by law with quality control, document retrieval (RAG, BM25 written by hand), answers generated with the Mistral API and a mandatory citation of the law. Above all, an **evaluation grid of 40 questions**: accuracy, right law cited, justified refusals, retrieval recall, and human review of disputed cases.
 
-- **Sans le livret** : 22 % de réponses fausses, alors que le modèle cite une loi dans 97 % des cas (exemple : l'ancienne règle des 6 secondes pour le gardien)
-- **Avec le livret** : aucune réponse fausse ; nouveautés 2026/27 traitées 3 fois sur 3 (0 sur 3 sans)
-- **v1 → v2** : l'analyse des erreurs désigne la recherche comme maillon faible ; une fois corrigée, 94 % de réponses exactes (81 % en v1) et 3 % de refus (19 % en v1)
-- **Juge automatique contrôlé** : les 3 verdicts « faux » étaient démentis à la relecture dans le texte officiel
+- **Without the booklet**: 22% wrong answers, although the model cites a law in 97% of cases (for example, the old 6-second rule for the goalkeeper)
+- **With the booklet**: no wrong answer; the 2026/27 changes handled 3 times out of 3 (0 out of 3 without it)
+- **v1 → v2**: error analysis pointed to retrieval as the weak link; once fixed, 94% correct answers (81% in v1) and 3% refusals (19% in v1)
+- **Automatic judge checked**: its 3 "wrong" verdicts were all overturned when checked against the official text
 
-**Stack :** Python · pypdf · BM25 · API Mistral · unittest (17 tests)
+**Stack:** Python · pypdf · BM25 · Mistral API · unittest (17 tests)
 
-[![Code](https://img.shields.io/badge/Code_et_résultats-GitHub-181717?style=flat-square&logo=github)](https://github.com/Julie-Landrevie/lois-du-jeu-ia)
-
----
-
-## 📏 Vestiaire — seuils féminins et outil de suivi pour les staffs
-
-> **Les seuils de sprint masculins cachent-ils des joueuses ?**
-
-Les seuils de vitesse publiés par **SkillCorner** (sprint > 23 km/h, accélération > 2,7 m/s² chez les femmes ; 25 km/h et 3 m/s² chez les hommes) appliqués aux GPS de SoccerMon. Les seuils sont ceux de SkillCorner ; les calculs sur SoccerMon sont les miens.
-
-- **43 % → 15 %** des séances de match sans aucun sprint, seuils masculins puis féminins
-- **16 → 69 m** de sprint par match (médiane)
-- **0,96** de corrélation de rang entre les deux classements : le gain est individuel, l'ordre des joueuses change peu
-- Prototype d'outil de suivi pensé pour un staff
-
-**Stack :** Python · pandas · unittest
-
-[![Code](https://img.shields.io/badge/Code_et_résultats-GitHub-181717?style=flat-square&logo=github)](https://github.com/Julie-Landrevie/vestiaire-metrics)
+[![Code](https://img.shields.io/badge/Code_and_results-GitHub-181717?style=flat-square&logo=github)](https://github.com/Julie-Landrevie/lois-du-jeu-ia)
 
 ---
 
-## ⚖️ Comparer les joueuses à opportunités égales
+## 📏 Vestiaire — women-specific thresholds and a monitoring tool for staffs
 
-> **Le classement d'une joueuse change-t-il quand on tient compte de son temps de jeu, de la possession de son équipe et de ses adversaires ?**
+> **Do men's sprint thresholds hide some players?**
 
-634 matchs de quatre championnats féminins 2023/24 (WSL, Frauen-Bundesliga, Liga F, Serie A — StatsBomb Open Data).
+The speed thresholds published by **SkillCorner** (sprint > 23 km/h, acceleration > 2.7 m/s² for women; 25 km/h and 3 m/s² for men), applied to the SoccerMon GPS data. The thresholds are SkillCorner's; the calculations on SoccerMon are mine.
 
-- **×1,33** de pressions par minute pour une remplaçante, comparée à elle-même titulaire sur la même fenêtre de match (200 joueuses)
-- **34 %** des joueuses changent nettement de rang en pressions quand on passe du « par 90 » au « par possession adverse »
-- **Aucune façon de compter les pressions n'est neutre** : le par 90 défavorise les joueuses des équipes dominantes (−0,33), le par possession les favorise (+0,30), même corrigé par zone (+0,37)
-- Application pour comparer deux joueuses selon la normalisation choisie
+- **43% → 15%** of match sessions with no sprint at all, men's then women's thresholds
+- **16 → 69 m** of sprinting per match (median)
+- **0.96** rank correlation between the two rankings: the gain is individual, the order of the players changes little
+- Prototype of a monitoring tool designed for a staff
 
-**Stack :** Python · pandas · bootstrap · Streamlit · Altair · pytest
+**Stack:** Python · pandas · unittest
 
-[![App](https://img.shields.io/badge/▶_Application-Streamlit-0d8f84?style=flat-square&logo=streamlit)](https://womens-football-opportunity.streamlit.app)
+[![Code](https://img.shields.io/badge/Code_and_results-GitHub-181717?style=flat-square&logo=github)](https://github.com/Julie-Landrevie/vestiaire-metrics)
+
+---
+
+## ⚖️ Comparing players on equal opportunities
+
+> **Does a player's ranking change once we account for her playing time, her team's possession and her opponents?**
+
+634 matches from four women's leagues in 2023/24 (WSL, Frauen-Bundesliga, Liga F, Serie A — StatsBomb Open Data).
+
+- **×1.33** pressures per minute for a substitute, compared with herself as a starter in the same match window (200 players)
+- **34%** of players clearly change rank in pressures between "per 90" and "per opponent possession"
+- **No way of counting pressures is neutral**: per 90 penalises players from dominant teams (−0.33), per possession favours them (+0.30), even when corrected by zone (+0.37)
+- An app to compare two players under the chosen normalisation
+
+**Stack:** Python · pandas · bootstrap · Streamlit · Altair · pytest
+
+[![App](https://img.shields.io/badge/▶_App-Streamlit-0d8f84?style=flat-square&logo=streamlit)](https://womens-football-opportunity.streamlit.app)
 [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/Julie-Landrevie/womens-football-opportunity)
 
 ---
 
 ## 🧱 Analytics Cup 2.0 (SkillCorner × PySport) — highline
 
-> **Une équipe doit-elle remonter sa ligne défensive quand le porteur du ballon est libre ?**
+> **Should a team push its defensive line up when the ball carrier is free?**
 
-Sur les 20 matchs de tracking ouverts de SkillCorner (A-League 2024/25), je mesure ce qu'une ligne plus haute rapporte (tirs créés dans les 15 s) et ce qu'elle coûte (tirs concédés), situation par situation, avec son incertitude, puis j'en fais un outil de décision ouvert pour un staff.
+On SkillCorner's 20 open tracking matches (A-League 2024/25), I measure what a higher line brings (shots created within 15 s) and what it costs (shots conceded), situation by situation, with its uncertainty, and turn it into an open decision tool for a staff.
 
-- **Données vérifiées d'abord** : la caméra suit le ballon, les 10 joueurs de champ ne sont tous détectés que dans 14 % des moments ; l'erreur de position est simulée pour chaque ligne (incertitude médiane 0,9 m)
-- **Résultat solide** : l'écart entre porteur libre et porteur pressé, **−2,34 points** (IC 95 % −3,34 à −1,42), dans les deux moitiés des données et dans les 9 variantes de mes choix. Une ligne plus haute paie quand le porteur est pressé (+1,43), coûte plutôt quand il est libre (−0,90, une tendance)
-- **Ce qui n'est pas établi, écrit dans le README** : association et non causalité, 20 matchs, résultat porté par des positions extrapolées, Body Pose exploratoire
-- Protocole publié avant les résultats, journal des décisions, CI sur 3 systèmes, API pour ses propres données de tracking
+- **Data checked first**: the camera follows the ball, and all 10 outfield players are detected in only 14% of moments; the position error is simulated for each line (median uncertainty 0.9 m)
+- **Solid result**: the gap between a free and a pressed carrier, **−2.34 points** (95% CI −3.34 to −1.42), in both halves of the data and across the 9 variants of my choices. A higher line pays when the carrier is pressed (+1.43) and tends to cost when he is free (−0.90, a tendency)
+- **What is not established, written in the README**: association and not causation, 20 matches, a result that rests on extrapolated positions, exploratory Body Pose
+- Protocol published before the results, decision log, CI on 3 systems, API for your own tracking data
 
-**Stack :** Python · pandas · bootstrap par match · SkillCorner open data (tracking, Game Intelligence, Body Pose) · pytest · GitHub Actions
+**Stack:** Python · pandas · bootstrap by match · SkillCorner open data (tracking, Game Intelligence, Body Pose) · pytest · GitHub Actions
 
-[![Code](https://img.shields.io/badge/Code_et_README-GitHub-181717?style=flat-square&logo=github)](https://github.com/Julie-Landrevie/highline)
-
----
-
-## 🔬 Dix études courtes sur le football féminin
-
-Dix questions, un même dépôt, des intervalles de confiance à chaque fois (StatsBomb Open Data ; Wikipédia pour les affluences).
-
-| Étude | Question | Résultat clé |
-|-------|----------|--------------|
-| **Phases arrêtées** | Le football féminin dépend-il davantage des coups de pied arrêtés ? | Non : 39,8 % du xG hors penalty des deux côtés (écart 0,0 point, IC 95 % −1,3 à +1,3). La définition retenue pèse plus que le genre (17 % → 50 %) |
-| **Penalties** | Où tirent les joueuses, avec quelle réussite ? | 45 % visent le bas à droite de la gardienne ; 60,9 % de réussite en séance de tirs au but contre 76,2 % en match. Pour prédire la direction, la barre à battre est 55 %, pas 33 % |
-| **Fiabilité des statistiques** | Combien de minutes avant qu'une statistique par 90 soit fiable ? | 22 statistiques sur 24 fiables sur une saison de WSL ; les contres demandent 2 026 minutes. Aussi fiables que chez les hommes à minutes égales |
-| **Test du quart supérieur** | Les styles intenses sont-ils plus fréquents chez les joueuses ? (méthode SCOUTED × SkillCorner) | 39 % des joueuses de WSL dépassent le top 25 % de la Premier League en pressions, 4 % en duels aériens ; témoin masculin entre 20 et 28 % |
-| **Liga F par phase** | Passer plus par minute de possession, est-ce gagner plus ? | D'un match à l'autre, non (−0,14). Entre équipes, une piste à confirmer : +0,56 sur 16 équipes (IC 95 % −0,05 à +0,85) |
-| **Cinq championnats** | Le style est-il celui de la ligue ou de l'équipe ? | Celui de l'équipe : le championnat explique 0 à 15 % des écarts (62 équipes). Passer plus que d'habitude ne rapporte pas plus de points (−0,10, IC 95 % −0,14 à −0,05) |
-| **Grand stade** | En WSL, que change un match dans le stade de l'équipe masculine ? | Près de cinq fois plus de public (×4,7, IC 95 % ×3,9 à ×5,7). Pas de changement visible sur le terrain une fois les adversaires pris en compte, mais l'incertitude reste large. Et pas de hausse visible ensuite au stade habituel (×0,90, IC 95 % ×0,77 à ×1,04) |
-| **Corners** | Que peut-on croire au bout d'une saison ? | Comment une équipe joue ses corners cette saison-là (part jouée court : fiabilité 0,74), pas ce qu'ils rapportent (0,54 au mieux). Les buts sur corner ne se répètent pas la saison suivante (lien de 0,06, NWSL 2017-2026). Et jouer court rapporte moins : −1,1 xG pour 100 corners (IC 95 % −1,7 à −0,5) |
-| **Actions défensives** | Les compter ou leur donner une valeur ? Et est-ce juste ? | Compter est fiable plus vite, dans les huit saisons testées (840 minutes environ, contre 4 580 pour la valeur nette). Mais faire plus d'actions n'est pas défendre mieux : les défenseures sélectionnées en équipe nationale en font moins (−0,45 écart-type, IC 95 % −0,69 à −0,20). Mieux vaut les rapporter à ce que demandent ses zones, sans oublier le niveau du club |
-| **Changer de club** | Quelles statistiques suivent une joueuse qui part ? | Ses passes réussies prennent surtout le niveau de sa nouvelle équipe (0,82 sur 1, IC 95 % 0,67 à 0,98), ses conduites aussi (0,72). Pour les dribbles, les tacles et les duels, le niveau de l'équipe compte peu. Mon pronostic (les passes suivent mieux la joueuse que les actions défensives) n'est pas confirmé |
-
-**Stack :** Python · pandas · bootstrap · intervalles de Wilson · Spearman-Brown · pytest
-
-[![Code](https://img.shields.io/badge/Code_et_résultats-GitHub-181717?style=flat-square&logo=github)](https://github.com/Julie-Landrevie/womens-football-studies)
+[![Code](https://img.shields.io/badge/Code_and_README-GitHub-181717?style=flat-square&logo=github)](https://github.com/Julie-Landrevie/highline)
 
 ---
 
-## 🗂️ Tous les projets
+## 🔬 Ten short studies on women's football
 
-| Projet | Description | Stack | App |
-|--------|-------------|-------|-----|
-| ⚖️ **Suivi de charge — football féminin** | Charge interne et externe, GPS, alertes, retour au jeu, seuils féminins — SoccerMon | R · arrow · Plotly | [Tableau de bord ↗](https://julie-landrevie.github.io/womens-football-load-monitoring/) |
-| 📏 **Vestiaire** | Seuils de sprint féminins (SkillCorner) sur les GPS SoccerMon : 43 % → 15 % de matchs sans sprint | Python · pandas | [Code ↗](https://github.com/Julie-Landrevie/vestiaire-metrics) |
-| 🎲 **Simulateur de fin de saison** | Titre, Europe, maintien : 20 000 fins de saison pour quatre championnats féminins (France, Angleterre, Espagne, Allemagne), mises à jour deux fois par semaine | Python · Poisson · Streamlit · GitHub Actions | [Live ↗](https://womens-league-simulator.streamlit.app) |
-| ⚖️ **Opportunités égales** | Classer les joueuses par minute, par possession, par fenêtre de match — 4 championnats féminins | Python · Streamlit · Altair | [Live ↗](https://womens-football-opportunity.streamlit.app) |
-| 🔬 **Dix études courtes** | Phases arrêtées, penalties, fiabilité des statistiques, test du quart supérieur, Liga F par phase, style de cinq championnats, grand stade, corners, actions défensives, changement de club | Python · bootstrap · pytest | [Code ↗](https://github.com/Julie-Landrevie/womens-football-studies) |
-| 🧱 **highline (Analytics Cup 2.0)** | Remonter la ligne défensive selon la situation du porteur : gain et coût en tirs, avec incertitude — tracking SkillCorner | Python · bootstrap · Body Pose | [Code ↗](https://github.com/Julie-Landrevie/highline) |
-| 🤖 **Assistant IA — Lois du Jeu** | RAG sur le livret IFAB 2026/27 et grille d'évaluation : 22 % → 0 % de réponses fausses avec le texte officiel | Python · BM25 · API Mistral | [Code ↗](https://github.com/Julie-Landrevie/lois-du-jeu-ia) |
-| 🔍 **ScoutPro** | Scouting interactif — 621 joueuses (4 championnats féminins 2023/24) et 6 560 joueurs, référentiels séparés, percentiles par poste, fiche données + vidéo | Python · StatsBomb · Streamlit | [Live ↗](https://scoutpro-football.streamlit.app) |
-| 🏃 **Physical Intensity & Tracking** | Kilométrage, vitesse max, zones d'intensité — SkillCorner + Metrica Sports | Python · pandas · Plotly | [Live ↗](https://physical-tracking.streamlit.app) |
-| 📊 **Tactical Dashboard** | Réseaux de passes, xG, pressing, heatmaps — StatsBomb Open Data | Python · mplsoccer · Plotly | [Live ↗](https://tactical-dashboard-football.streamlit.app) |
-| 🕸️ **Pass Network & Team Structure** | Réseaux de passes, joueurs pivots par centralité | Python · NetworkX · mplsoccer | [Live ↗](https://pass-network.streamlit.app) |
-| 🎯 **xG & Shooting Profile** | Qualité des tirs, shot maps, profils de finisseurs | Python · StatsBomb · mplsoccer | [Live ↗](https://xg-shooting-analysis.streamlit.app) |
-| 🏆 **World Cup 2026 Predictor** | Modèle de Poisson + Monte Carlo (2 000 simulations) | Python · SciPy · Streamlit | [Live ↗](https://worldcup-2026-predictor.streamlit.app) |
-| ⚽ **MPG Optimizer** | Fantasy football — programmation linéaire sous contraintes (PuLP), API MPG × FBref | Python · PuLP · Streamlit | [Live ↗](https://mpg-optimizer.streamlit.app) |
+Ten questions, one repository, confidence intervals every time (StatsBomb Open Data; American Soccer Analysis for NWSL corners; Wikipedia for attendances).
 
----
+| Study | Question | Key result |
+|-------|----------|------------|
+| **Set pieces** | Does women's football rely more on set pieces? | No: 39.8% of non-penalty xG on both sides (gap 0.0 points, 95% CI −1.3 to +1.3). The definition chosen matters more than gender (17% → 50%) |
+| **Penalties** | Where do women shoot, and how often do they score? | 45% aim low, to the goalkeeper's right; 60.9% scored in shoot-outs against 76.2% in matches. To predict the direction, the baseline to beat is 55%, not 33% |
+| **Reliability of statistics** | How many minutes before a per-90 statistic is reliable? | 22 statistics out of 24 are reliable over a WSL season; blocks need 2,026 minutes. As reliable as in men's football for the same minutes |
+| **Top-quarter test** | Are intense styles more common among women? (SCOUTED × SkillCorner method) | 39% of WSL players beat the Premier League's top 25% in pressures, 4% in aerial duels; the men's control stays between 20 and 28% |
+| **Liga F by phase** | Does passing more per minute of possession mean winning more? | From one match to the next, no (−0.14). Between teams, a lead to confirm: +0.56 on 16 teams (95% CI −0.05 to +0.85) |
+| **Five leagues** | Does style belong to the league or to the team? | To the team: the league explains 0 to 15% of the differences (62 teams). Passing more than usual does not bring more points (−0.10, 95% CI −0.14 to −0.05) |
+| **Big stadium** | In the WSL, what changes when a match is played in the men's stadium? | Almost five times the crowd (×4.7, 95% CI ×3.9 to ×5.7). No visible change on the pitch once opponents are accounted for, but the uncertainty remains wide. And no visible rise afterwards at the usual ground (×0.90, 95% CI ×0.77 to ×1.04) |
+| **Corners** | What can we trust after one season? | How a team takes its corners that season (share played short: reliability 0.74), not what they bring (0.54 at best). Goals from corners do not repeat the following season (link of 0.06, NWSL 2017–2026). And playing short brings less: −1.1 xG per 100 corners (95% CI −1.7 to −0.5) |
+| **Defensive actions** | Count them or give them a value? And is it right? | Counting becomes reliable sooner, in all eight seasons tested (about 840 minutes, against 4,580 for net value). But more actions is not better defending: defenders selected for their national team make fewer (−0.45 standard deviations, 95% CI −0.69 to −0.20). Better to compare them with what her zones ask for, keeping the level of the club in mind |
+| **Changing club** | Which statistics follow a player who leaves? | Her completed passes mostly take the level of her new team (0.82 on a 0-to-1 scale, 95% CI 0.67 to 0.98), and so do her carries (0.72). For dribbles, tackles and duels, the team's level matters little. My prediction (passing follows the player better than defending) is not confirmed |
 
-## 📹 Analyse Vidéo
+**Stack:** Python · pandas · bootstrap · Wilson intervals · Spearman-Brown · pytest
 
-Les projets data ne racontent qu'une partie de l'histoire.
-
-**Once Sport** : 96 actions codées sur le résumé de Manchester City – PSG, avec mon propre panneau de codage (40 types d'actions, 9 zones).
-
-**Tennis de table** : finale des Championnats de France 2025 codée point par point dans Dartfish (151 points) — 62 % des points du vainqueur gagnés en coup droit, 91 % au 7e set.
-
-**Dartfish** : codage de la finale de la Supercoupe d'Espagne (Real Madrid 2-5 FC Barcelone), positionnement du gardien sur les frappes croisées, et plan d'entraînement en 4 blocs (technique, physique, tactique, mental).
-
-[![Vidéo](https://img.shields.io/badge/▶_Voir_l'analyse-YouTube-FF0000?style=flat-square&logo=youtube)](https://youtu.be/QwjbEjAHlig)
-[![Portfolio](https://img.shields.io/badge/Détails-Portfolio-0d8f84?style=flat-square)](https://julie-landrevie.github.io/)
+[![Code](https://img.shields.io/badge/Code_and_results-GitHub-181717?style=flat-square&logo=github)](https://github.com/Julie-Landrevie/womens-football-studies)
 
 ---
 
-## 🛠️ Stack technique
+## 🗂️ All projects
+
+| Project | Description | Stack | Link |
+|---------|-------------|-------|------|
+| ⚖️ **Load monitoring — women's football** | Internal and external load, GPS, alerts, return to play, women-specific thresholds — SoccerMon | R · arrow · Plotly | [Dashboard ↗](https://julie-landrevie.github.io/womens-football-load-monitoring/) |
+| 📏 **Vestiaire** | Women-specific sprint thresholds (SkillCorner) on SoccerMon GPS data: 43% → 15% of match sessions with no sprint | Python · pandas | [Code ↗](https://github.com/Julie-Landrevie/vestiaire-metrics) |
+| 🎲 **End-of-season simulator** | Title, Europe, survival: 20,000 season endings for four women's leagues (France, England, Spain, Germany), updated twice a week | Python · Poisson · Streamlit · GitHub Actions | [Live ↗](https://womens-league-simulator.streamlit.app) |
+| ⚖️ **Equal opportunities** | Ranking players per minute, per possession, per match window — 4 women's leagues | Python · Streamlit · Altair | [Live ↗](https://womens-football-opportunity.streamlit.app) |
+| 🔬 **Ten short studies** | Set pieces, penalties, reliability of statistics, top-quarter test, Liga F by phase, style of five leagues, big stadium, corners, defensive actions, changing club | Python · bootstrap · pytest | [Code ↗](https://github.com/Julie-Landrevie/womens-football-studies) |
+| 🧱 **highline (Analytics Cup 2.0)** | Pushing the defensive line up depending on the ball carrier: gain and cost in shots, with uncertainty — SkillCorner tracking | Python · bootstrap · Body Pose | [Code ↗](https://github.com/Julie-Landrevie/highline) |
+| 🤖 **AI assistant — Laws of the Game** | RAG on the IFAB 2026/27 booklet and an evaluation grid: 22% → 0% wrong answers with the official text | Python · BM25 · Mistral API | [Code ↗](https://github.com/Julie-Landrevie/lois-du-jeu-ia) |
+| 🔍 **ScoutPro** | Interactive scouting — 621 women (4 leagues, 2023/24) and 6,560 men, separate reference groups, percentiles by position, data + video player card | Python · StatsBomb · Streamlit | [Live ↗](https://scoutpro-football.streamlit.app) |
+| 🏃 **Physical Intensity & Tracking** | Distance covered, top speed, intensity zones — SkillCorner + Metrica Sports | Python · pandas · Plotly | [Live ↗](https://physical-tracking.streamlit.app) |
+| 📊 **Tactical Dashboard** | Pass networks, xG, pressing, heatmaps — StatsBomb Open Data | Python · mplsoccer · Plotly | [Live ↗](https://tactical-dashboard-football.streamlit.app) |
+| 🕸️ **Pass Network & Team Structure** | Pass networks, key players by centrality | Python · NetworkX · mplsoccer | [Live ↗](https://pass-network.streamlit.app) |
+| 🎯 **xG & Shooting Profile** | Shot quality, shot maps, finisher profiles | Python · StatsBomb · mplsoccer | [Live ↗](https://xg-shooting-analysis.streamlit.app) |
+| 🏆 **World Cup 2026 Predictor** | Poisson model + Monte Carlo (2,000 simulations) | Python · SciPy · Streamlit | [Live ↗](https://worldcup-2026-predictor.streamlit.app) |
+| ⚽ **MPG Optimizer** | Fantasy football — linear programming under constraints (PuLP), MPG API × FBref | Python · PuLP · Streamlit | [Live ↗](https://mpg-optimizer.streamlit.app) |
+
+---
+
+## 📹 Video analysis
+
+Data projects only tell part of the story.
+
+**Once Sport**: 96 actions coded on the highlights of Manchester City – PSG, with my own coding panel (40 action types, 9 zones).
+
+**Table tennis**: final of the 2025 French Championships coded point by point in Dartfish (151 points) — 62% of the winner's points won with the forehand, 91% in the 7th set.
+
+**Dartfish**: coding of the Spanish Super Cup final (Real Madrid 2-5 FC Barcelona), goalkeeper positioning on cross-goal shots, and a training plan in 4 blocks (technical, physical, tactical, mental).
+
+[![Video](https://img.shields.io/badge/▶_Watch_the_analysis-YouTube-FF0000?style=flat-square&logo=youtube)](https://youtu.be/QwjbEjAHlig)
+[![Portfolio](https://img.shields.io/badge/Details-Portfolio-0d8f84?style=flat-square)](https://julie-landrevie.github.io/)
+
+---
+
+## 🛠️ Technical stack
 
 ```
-Analyse vidéo    │ Dartfish · Once Sport · Nacsport
-Programmation    │ Python · pandas · mplsoccer · Plotly · Streamlit
+Video analysis   │ Dartfish · Once Sport · Nacsport
+Programming      │ Python · pandas · mplsoccer · Plotly · Streamlit
                  │ R · tidyverse · ggplot2 · R Markdown
-IA générative    │ RAG (recherche BM25) · API Mistral · évaluation (juge automatique + relecture)
-Statistiques     │ bootstrap · intervalles de Wilson · Spearman-Brown · Poisson · Monte Carlo
-Sources data     │ StatsBomb · SkillCorner (tracking, Game Intelligence, Body Pose) · Metrica Sports · SoccerMon (GPS) · FBref
-Environnement    │ Jupyter · Git · VS Code · GitHub Pages
+Generative AI    │ RAG (BM25 retrieval) · Mistral API · evaluation (automatic judge + human review)
+Statistics       │ bootstrap · Wilson intervals · Spearman-Brown · Poisson · Monte Carlo
+Data sources     │ StatsBomb · SkillCorner (tracking, Game Intelligence, Body Pose) · Metrica Sports · SoccerMon (GPS) · FBref
+Environment      │ Jupyter · Git · VS Code · GitHub Pages
 ```
 
 ---
@@ -187,16 +187,16 @@ Environnement    │ Jupyter · Git · VS Code · GitHub Pages
 ## 🎓 Certifications
 
 - 🎓 **Sports Analytics** — University of Michigan (Coursera)
-- 🎓 **Analyse Vidéo & Data dans le Sport** — Université de Lorraine
+- 🎓 **Video & Data Analysis in Sport** — Université de Lorraine
 - ✅ **Dartfish Certified Analyst**
-- ✅ **Once Sport Certified** 
-- 🔨 **Nacsport Certified** *(en cours)*
+- ✅ **Once Sport Certified**
+- 🔨 **Nacsport Certified** *(in progress)*
 
 ---
 
-## 📬 Me contacter
+## 📬 Contact
 
-Je suis ouverte à toute opportunité en **data analyst**, **data / IA appliquée au sport**, **analyste vidéo**, **sport science** ou **scout data** — club, agence, éditeur de données ou fédération.
+I am open to any opportunity as a **data analyst**, in **data / AI applied to sport**, **video analysis**, **sport science** or **data scouting** — club, agency, data provider or federation.
 
 **[julie.landrevie@free.fr](mailto:julie.landrevie@free.fr)** · **[Portfolio](https://julie-landrevie.github.io/)** · **[Notion](https://notion.so/julie-landrevie)** · **[LinkedIn](https://linkedin.com/in/julie-landrevie)**
 
